@@ -36,11 +36,16 @@ h3{font-size:17px;margin:0 0 8px}
 .hero__art .url{font-size:13px;opacity:.75;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
 .hero__art h3{font-size:26px;line-height:1.15;font-weight:700;margin:0 0 10px}
 .hero__art p{font-size:14px;opacity:.85;margin:0 0 18px}
-.hero__art .bar{height:10px;border-radius:99px;background:rgba(255,255,255,.35);margin:8px 0;width:70%}
-.hero__art .bar.s{width:45%}
-.hero__art .bar.xs{width:28%}
-.hero__art .mock{background:rgba(255,255,255,.14);border-radius:14px;padding:16px;margin-top:16px}
-.hero__art .imgline{height:70px;border-radius:10px;background:rgba(255,255,255,.28);margin-bottom:10px}
+.hero__art .mini{background:#fff;color:#12181A;border-radius:16px;padding:14px 16px 13px;margin-top:16px;box-shadow:0 16px 34px rgba(0,0,0,.18)}
+.hero__art .mini__top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hero__art .mini__name{font-weight:700;font-size:15.5px}
+.hero__art .mini__open{font-size:11px;font-weight:700;color:#0E7C7B;background:#E5F0EE;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.hero__art .mini__sub{font-size:12px;color:#5C6669;margin:2px 0 0}
+.hero__art .mini__line{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #E7EBE9;padding-top:9px;margin-top:10px;font-size:12.5px}
+.hero__art .mini__stars{color:#E0A030;letter-spacing:.08em}
+.hero__art .mini__score{color:#3D4749;font-weight:600;margin-left:4px}
+.hero__art .mini__hours{color:#5C6669}
+.hero__art .mini__btn{background:#0E7C7B;color:#fff;font-weight:700;font-size:12px;border-radius:99px;padding:6px 12px;white-space:nowrap}
 .sec{padding:60px 0}
 .sec.band{background:#fff;border-top:1px solid #E7EBE9;border-bottom:1px solid #E7EBE9}
 .works{display:grid;gap:16px;margin-top:28px}
@@ -95,7 +100,12 @@ footer a{color:#E6F1EF}
       <div class="url">yourbusiness.co.nz</div>
       <h3>Your business, one page, done right.</h3>
       <p>Hours. Services. Reviews. Directions. Call button.</p>
-      <div class="mock"><div class="imgline"></div><div class="bar"></div><div class="bar s"></div><div class="bar xs"></div></div>
+      <div class="mini">
+        <div class="mini__top"><span class="mini__name">Your business</span><span class="mini__open">Open now</span></div>
+        <div class="mini__sub">Your street &middot; Your town</div>
+        <div class="mini__line"><span><span class="mini__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="mini__score">5.0 &middot; 24 reviews</span></span><span class="mini__hours">Mon&ndash;Sat &middot; 8am&ndash;6pm</span></div>
+        <div class="mini__line"><span class="mini__hours">Directions &middot; Book a time</span><span class="mini__btn">Call now</span></div>
+      </div>
     </div>
   </div>
 </section>
