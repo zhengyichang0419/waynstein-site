@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waynstein.com/sitemap.xml

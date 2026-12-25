@@ -1,0 +1,21 @@
+# Waynstein
+
+> Waynstein builds one-page websites for local businesses in New Zealand, sells a one-page website template pack, and runs Waynstein Local — a free local helper directory that is just getting started.
+
+## Pages
+
+- [Home](https://waynstein.com/): one-page websites for local businesses in New Zealand, live within 48 hours.
+- [Template Pack](https://waynstein.com/products/): six industry one-page website templates (car detailing, café, barber, plumber, Pilates studio, pet grooming), plus a shared stylesheet, guide and licence.
+- [Waynstein Local](https://waynstein.com/local/): free local helper directory, starting with plumbers in Hamilton. Customers can ask for local help; local helpers can apply for a free listing.
+- [Privacy Policy](https://waynstein.com/privacy/)
+- [Terms & Conditions](https://waynstein.com/terms/)
+- [Sitemap](https://waynstein.com/sitemap.xml)
+
+## Key facts
+
+- Template pack: US$29 one-time (approx. NZ$50), digital download delivered by email after payment. Six HTML/CSS templates, one shared stylesheet, an English guide and a single-business licence. Checkout is handled by Creem.
+- Done-for-you one-page website: NZ$199 one-time for the first 5 businesses, then NZ$499. Live within 48 hours; preview before paying; first year domain and hosting included; renewal NZ$49/year after the first year.
+- Waynstein Local: free for customers to browse and free for local helpers to be listed, with no commission. Just starting with plumbers in Hamilton; handyman, lawn mowing, electrician, car detailing and pet grooming will open as local helpers join. No merchant listings, ratings, reviews or photos are published yet.
+- Contact: support@waynstein.com
+
+Last updated: 2026-12-25
